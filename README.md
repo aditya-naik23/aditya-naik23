@@ -6,13 +6,13 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aditya-naik23"><img src="https://www.gitskins.com/api/section/hero?username=aditya-naik23&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240117429%3Fu%3D82b41f9bf79145caebeb1d068a21f0864915c74a%26v%3D4" alt="aditya-naik23 hero visual" /></a>
 </p>
 
-<p><b>Frontend or full-stack engineer</b></p>
+<p><b>Raw data in. Patterns out. Models shipped. Computer Engineering student, ML & Data.</b></p>
 
 </div>
 
 ## The idea behind the work
 
-> CS Engineering student @ DYPIT Pune | Python, C, SQL | Exploring ML/AI | Open to internships
+> CS Engineering student @ DYPIT Pune | Python, SQL | Exploring ML/AI | Open to internships
 
 - 👥 **1** followers · **0** following
 
